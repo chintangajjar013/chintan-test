@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<page id="Page@2077428505:1774480710239" name="page1" version="6.0.1">
+    <element height="46" id="Element@1362808962:1774480710237" name="Start Of Call" start_of_call="true" type="Page Entry" width="114" x="230" y="30">
+        <exit_states>
+            <exit_state name="next" target="Element@1770581567:1774480719757"/>
+        </exit_states>
+    </element>
+    <element height="46" id="Element@1770581567:1774480719757" name="Audio_01" src="com.audium.server.voiceElement.audio.MAudio" type="Voice Element" width="100" x="233" y="121">
+        <exit_states>
+            <exit_state name="done" target="Element@196570804:1774480799402"/>
+        </exit_states>
+    </element>
+    <element height="46" id="Element@196570804:1774480799402" name="CVP Subdialog Return_01" src="com.audium.server.voiceElement.internal.CiscoSubdialogReturnElement" type="Subdialog Return" width="185" x="195" y="221">
+        <exit_states>
+            <exit_state name="done"/>
+        </exit_states>
+    </element>
+</page>
